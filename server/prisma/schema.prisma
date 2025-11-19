@@ -1,0 +1,31 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../node_modules/.prisma/client"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Our primary data model for the asset information.
+model Asset {
+  id                   String    @id @default(cuid())
+  assetId              String    @unique // The original ID from the JSON file
+  nickname             String?   // Extracted from the assetInfo JSON string
+  balanceCurrent       Float
+  primaryAssetCategory String
+  wealthAssetType      String
+
+  // Storing the complex, nested data as JSON is a pragmatic trade-off
+  // for this assignment. It allows us to handle the varied and nested
+  // data structures without creating a complex relational schema.
+  assetInfoJson        Json
+  holdingsJson         Json? // This field can be null
+
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+}

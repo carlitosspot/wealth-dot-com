@@ -23,6 +23,8 @@ client/.vite
 # Database files for the server
 # Ignore the SQLite database file
 server/*.db
+prisma/dev.db
+
 
 # IDE/Editor specific files
 .vscode/

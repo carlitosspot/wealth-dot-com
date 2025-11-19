@@ -2,6 +2,15 @@
 
 Author: Carlos Renoj
 
+## How to setup
+
+- git clone <repo-url>
+- cd server
+- npm install
+- npx prisma migrate dev (This will create a fresh, empty dev.db)
+- npx prisma db seed (populate dev.db file)
+- npm start
+
 ## Design Decisions
 
 ### Type-Save
