@@ -14,6 +14,8 @@ The entire project was built and documented within the suggested 2-hour timefram
 ### Final Output
 
 Here is a screenshot of the final running application:
+<img width="640" height="936" alt="Screenshot 2025-11-19 at 6 56 33 PM" src="https://github.com/user-attachments/assets/0301d15f-5ef8-41cf-928a-a07775279919" />
+
 
 ---
 
